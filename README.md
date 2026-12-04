@@ -10,7 +10,7 @@ Open to internships in data analytics, data science and web development.
 
 | Project | What it is | Built with | Links |
 | --- | --- | --- | --- |
-| **Premiere HPL** | Product catalog website for my family's HPL business: 201 designs, shortlists, room previews and inquiries | Next.js, TypeScript, Three.js | [Website](https://premierehpl.com) · [Case study](https://stevengerald.vercel.app/projects/premiere-hpl/) |
+| **Premiere HPL** | Product catalog website for an HPL company: 201 designs, shortlists, room previews and inquiries | Next.js, TypeScript, Three.js | [Website](https://premierehpl.com) · [Case study](https://stevengerald.vercel.app/projects/premiere-hpl/) |
 | **[AudioMatch](https://github.com/SevenZ27/audio)** | Finds headphones with a similar sound from measured frequency-response data | Python, React, TypeScript, D3 | [Live](https://audio-chi-ten.vercel.app) · [Case study](https://stevengerald.vercel.app/projects/audio-match/) |
 | **[Gerah](https://github.com/SevenZ27/gerah)** | How temperatures in 38 Indonesian provincial capitals changed from 1981 to 2025 | Python, React, TypeScript, D3 | [Live](https://feeding-avxo.vercel.app) · [Case study](https://stevengerald.vercel.app/projects/gerah/) |
 | **[Credit Score](https://github.com/SevenZ27/UAS)** | Six classifiers compared with customer-disjoint validation, served in Streamlit | Python, scikit-learn, Streamlit | [Case study](https://stevengerald.vercel.app/projects/credit-score/) |
